@@ -73,4 +73,10 @@ regularly mishears; the raw transcript is always kept. A silent audio track is d
 Interested in using it or in a demo — open an issue in this repository or write on X:
 [@Vasiliypvm3b](https://x.com/Vasiliypvm3b).
 
+## Disclaimer
+
+This is a non-commercial educational project.
+BigBlueButton is a trademark of BigBlueButton Inc. This project is not affiliated with, endorsed by or sponsored by BigBlueButton Inc.;
+the name is mentioned only to describe compatibility.
+
 © 2026 vf-engineering. All rights reserved.
