@@ -56,6 +56,13 @@ regularly mishears; the raw transcript is always kept. A silent audio track is d
 | `bbb_status` / `bbb_stop` | progress and output folders / stop (the next run resumes) |
 | `bbb_sheet` | a contact sheet as an image |
 
+## Requirements
+
+- Windows 10/11 (OCR uses the engine built into Windows)
+- Python 3.11+ (ffmpeg is bundled, nothing else to install)
+- speech recognition runs on CPU with faster-whisper; no GPU or cloud keys needed
+- any MCP client: Claude Code, Claude Desktop, Cursor, Cline, …
+
 ## Related projects
 
 - [kompas-local](https://github.com/vf-engineering/kompas-local) — AI builds 3D parts and drawings in KOMPAS-3D
